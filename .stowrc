@@ -1,4 +1,5 @@
 --target=~/.config
 --ignore=.stowrc
+--ignore=ghostty
 --ignore=DS_Store
 --ignore=atuin/*
