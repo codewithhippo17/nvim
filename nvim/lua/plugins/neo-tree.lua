@@ -57,7 +57,7 @@ return {
     sources = { "filesystem", "buffers", "git_status" },
     open_files_do_not_replace_types = { "terminal", "Trouble", "trouble", "qf", "Outline" },
     filtered_items = {
-      visible = false,
+      visible = true, -- show everything by default; press H to hide filtered items
       force_visible_in_empty_folder = false,
       show_hidden_count = true,
       hide_dotfiles = true, -- hide .clangd, .config, etc.
@@ -120,6 +120,7 @@ return {
           desc = "Open with System Application",
         },
         ["P"] = { "toggle_preview", config = { use_float = false } },
+        ["H"] = "toggle_hidden", -- toggle visibility of filtered items (dotfiles, gitignored, etc.)
       },
     },
     default_component_configs = {
