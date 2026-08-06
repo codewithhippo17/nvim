@@ -37,6 +37,17 @@
     "/run/current-system/sw/bin"
       "$HOME/.nix-profile/bin"
   ];
+  programs.neovim = {
+    enable = true;
+    defaultEditor = true;
+    extraPackages = with pkgs; [
+      imagemagick
+    ];
+    extraLuaPackages = ps: [
+      ps.magick
+    ];
+  };
+
   programs.home-manager.enable = true;
   programs.zsh = {
     enable = true;
