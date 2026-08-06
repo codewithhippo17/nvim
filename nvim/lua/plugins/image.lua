@@ -1,16 +1,6 @@
 return {
   {
-    "vhyrro/luarocks.nvim",
-    priority = 1001, -- this plugin needs to run before anything else
-    opts = {
-      rocks = { "magick" },
-    },
-  },
-  {
     "3rd/image.nvim",
-    dependencies = {
-      "vhyrro/luarocks.nvim",
-    },
     opts = {
       backend = "kitty", -- Ghostty and Wezterm both support Kitty image protocol
       integrations = {
