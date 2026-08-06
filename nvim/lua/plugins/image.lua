@@ -1,6 +1,7 @@
 return {
   {
     "3rd/image.nvim",
+    build = false, -- Disable luarocks build on Nix
     opts = {
       backend = "kitty", -- Ghostty and Wezterm both support Kitty image protocol
       integrations = {
