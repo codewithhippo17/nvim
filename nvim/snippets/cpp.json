@@ -1,0 +1,41 @@
+{
+  "42 Canonical Class Header": {
+    "prefix": ["class", "occf"],
+    "body": [
+      "class ${1:ClassName} {",
+      "private:",
+      "  $0",
+      "public:",
+      "  ${1:ClassName}();",
+      "  ${1:ClassName}(const ${1:ClassName} &other);",
+      "  ${1:ClassName} &operator=(const ${1:ClassName} &other);",
+      "  ~${1:ClassName}();",
+      "};"
+    ],
+    "description": "42 Orthodox Canonical Class Form (Header)"
+  },
+  "42 Canonical Class Implementation": {
+    "prefix": ["classcpp", "occfcpp"],
+    "body": [
+      "#include \"${1:ClassName}.hpp\"",
+      "",
+      "${1:ClassName}::${1:ClassName}() {",
+      "}",
+      "",
+      "${1:ClassName}::${1:ClassName}(const ${1:ClassName} &other) {",
+      "  *this = other;",
+      "}",
+      "",
+      "${1:ClassName} &${1:ClassName}::operator=(const ${1:ClassName} &other) {",
+      "  if (this != &other) {",
+      "    // TODO: copy members",
+      "  }",
+      "  return (*this);",
+      "}",
+      "",
+      "${1:ClassName}::~${1:ClassName}() {",
+      "}"
+    ],
+    "description": "42 Orthodox Canonical Class Form (Implementation)"
+  }
+}
